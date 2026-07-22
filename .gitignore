@@ -57,3 +57,5 @@ lib/config/env/*.g.dart
 !.idea/
 .idea/*
 !.idea/runConfigurations/
+config.bat
+node_modules
